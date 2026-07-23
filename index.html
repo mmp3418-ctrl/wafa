@@ -77,7 +77,6 @@
             background-position: 0 0, 20px 20px;
         }
 
-        /* ==================== HEADER ==================== */
         .header {
             position:fixed; top:0; left:0; width:100%; z-index:1000;
             background:rgba(255,255,255,0.92); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
@@ -111,7 +110,6 @@
         .hamburger.active span:nth-child(2){opacity:0}
         .hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
 
-        /* ==================== HERO ==================== */
         .hero { min-height:90vh; display:flex; align-items:center; justify-content:center; position:relative; z-index:1; padding:120px 0 60px; }
         .hero-content { text-align:center; max-width:650px; margin:0 auto; }
         .hero-badge {
@@ -131,7 +129,6 @@
         .btn-outline { background:transparent; border:2px solid var(--logo-red); color:var(--logo-red); }
         .btn-outline:hover { background:var(--logo-red); color:#fff; transform:translateY(-3px); }
 
-        /* ==================== SECTIONS ==================== */
         .section { padding:55px 0; position:relative; z-index:1; }
         .section-white { background:var(--white); }
         .section-badge {
@@ -143,7 +140,6 @@
         .section-title { font-size:clamp(1.5rem,3vw,2rem); font-weight:800; color:var(--text-dark); margin-bottom:0.5rem; font-family:var(--font-heading); }
         .section-desc { color:var(--text-muted); max-width:500px; margin:0 auto 2rem; font-size:0.9rem; line-height:1.8; padding:0 10px; }
 
-        /* ==================== ABOUT ==================== */
         .about-wrap { max-width:800px; margin:0 auto; }
         .about-card {
             background:var(--white); border:1px solid var(--border-subtle);
@@ -160,7 +156,6 @@
         .about-text strong { color:var(--logo-blue); font-weight:700; }
         .about-text .red-strong { color:var(--logo-red); }
 
-        /* ==================== SERVICES ==================== */
         .services-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:1.2rem; max-width:950px; margin:0 auto; }
         .service-card {
             background:var(--white); border:1px solid var(--border-subtle);
@@ -185,8 +180,7 @@
         .service-card h3 { color:var(--text-dark); margin-bottom:0.3rem; font-size:1rem; }
         .service-card p { color:var(--text-muted); font-size:0.82rem; line-height:1.6; }
 
-        /* ==================== CONTACT ==================== */
-        .contact-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:1rem; max-width:800px; margin:0 auto; }
+        .contact-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:1rem; max-width:900px; margin:0 auto; }
         .contact-card {
             background:var(--white); border:1px solid var(--border-subtle);
             border-radius:var(--radius-md); padding:1.5rem 1.2rem; text-align:center;
@@ -213,7 +207,6 @@
         }
         .contact-link:hover { background:var(--logo-blue); color:#fff; }
 
-        /* ==================== FOOTER ==================== */
         .footer {
             background:var(--text-dark); padding:35px 0 18px;
             text-align:center; position:relative; z-index:1; color:#ccc;
@@ -322,10 +315,16 @@
         <section class="section section-white" id="contact"><div class="container">
             <div class="text-center" data-aos="fade-up"><span class="section-badge"><i class="fas fa-headset"></i> اتصل بنا</span><h2 class="section-title">نحن في <span style="color:var(--logo-blue);">خدمتكم</span></h2></div>
             <div class="contact-grid">
-                <div class="contact-card" data-aos="flip-left" data-aos-delay="50"><div class="contact-icon"><i class="fab fa-whatsapp"></i></div><h4>واتساب ١</h4><p class="sub">تواصل فوري</p><a href="https://wa.me/218914092900" target="_blank" class="contact-link">0914092900</a></div>
-                <div class="contact-card" data-aos="flip-left" data-aos-delay="100"><div class="contact-icon"><i class="fab fa-whatsapp"></i></div><h4>واتساب ٢</h4><p class="sub">تواصل فوري</p><a href="https://wa.me/218944092900" target="_blank" class="contact-link">0944092900</a></div>
-                <div class="contact-card" data-aos="flip-left" data-aos-delay="150"><div class="contact-icon"><i class="fas fa-phone-alt"></i></div><h4>هاتف</h4><p class="sub">اتصال مباشر</p><a href="tel:+218914092900" class="contact-link">0914092900</a></div>
-                <div class="contact-card" data-aos="flip-left" data-aos-delay="200">
+                <!-- اتصال مباشر 1 -->
+                <div class="contact-card" data-aos="flip-left" data-aos-delay="50"><div class="contact-icon"><i class="fas fa-phone-alt"></i></div><h4>اتصال مباشر ١</h4><p class="sub">للاستفسارات العامة</p><a href="tel:+218914092900" class="contact-link">0914092900</a></div>
+                <!-- اتصال مباشر 2 -->
+                <div class="contact-card" data-aos="flip-left" data-aos-delay="100"><div class="contact-icon"><i class="fas fa-phone-alt"></i></div><h4>اتصال مباشر ٢</h4><p class="sub">للحجز والمواعيد</p><a href="tel:+218944092900" class="contact-link">0944092900</a></div>
+                <!-- واتساب -->
+                <div class="contact-card" data-aos="flip-left" data-aos-delay="150"><div class="contact-icon"><i class="fab fa-whatsapp"></i></div><h4>واتساب</h4><p class="sub">تواصل فوري</p><a href="https://wa.me/218914092900" target="_blank" class="contact-link">0914092900</a></div>
+                <!-- واتساب المختبر -->
+                <div class="contact-card" data-aos="flip-left" data-aos-delay="200"><div class="contact-icon"><i class="fas fa-flask"></i></div><h4>واتساب المختبر</h4><p class="sub">للاستفسارات المخبرية</p><a href="https://wa.me/218914094499" target="_blank" class="contact-link">0914094499</a></div>
+                <!-- الموقع -->
+                <div class="contact-card" data-aos="flip-left" data-aos-delay="250">
                     <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><h4>موقعنا</h4><p class="sub">اضغط للانتقال</p>
                     <a href="https://maps.app.goo.gl/xyp4zMu7sT2z8jrf6?g_st=afm" target="_blank" class="contact-link"><i class="fas fa-location-dot"></i> افتح الخريطة</a>
                 </div>
@@ -338,9 +337,10 @@
         <p style="color:#bbb;margin-bottom:0.3rem;font-size:0.85rem;">للخدمات الطبية - عيادة الرأفة التخصصية</p>
         <div class="footer-links"><a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#contact">اتصل بنا</a></div>
         <div class="footer-contact">
-            <span><i class="fab fa-whatsapp"></i> 0914092900</span>
-            <span><i class="fas fa-phone"></i> 0944092900</span>
-            <span><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/xyp4zMu7sT2z8jrf6?g_st=afm" target="_blank" style="color:#bbb;text-decoration:none;">موقعنا على الخريطة</a></span>
+            <span><i class="fas fa-phone-alt"></i> اتصال: 0914092900</span>
+            <span><i class="fas fa-phone-alt"></i> اتصال: 0944092900</span>
+            <span><i class="fab fa-whatsapp"></i> واتساب: 0914092900</span>
+            <span><i class="fas fa-flask"></i> مختبر: 0914094499</span>
         </div>
         <div class="footer-bottom">© 2025 شركة الهلال الدولية للخدمات الطبية - عيادة الرأفة التخصصية. جميع الحقوق محفوظة.</div>
     </div></footer>
